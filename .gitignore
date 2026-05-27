@@ -1,0 +1,58 @@
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ===== Virtual environment =====
+env/
+venv/
+.venv/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== ML / Data =====
+data/
+datasets/
+*.csv
+*.tsv
+*.parquet
+*.h5
+*.pdf
+
+# ===== Models =====
+models/
+*.pkl
+*.joblib
+*.pt
+*.h5
+
+# ===== Logs & temp =====
+logs/
+*.log
+tmp/
+*.tmp
+lightning_logs/
+*.yaml
+
+wandb/
+*.log
+*.wandb
+*.yaml
+*.json
+
+
+# ===== OS / IDE =====
+.DS_Store
+.idea/
+.vscode/
+
+# ===== Secrets =====
+.env
+*.key
+*.pem
+
+# ===== System =====
+*.swp
